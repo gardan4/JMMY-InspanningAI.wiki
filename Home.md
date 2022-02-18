@@ -13,3 +13,8 @@ De doelstelling voor dit project is om bij te dragen aan het iDBPS-project, door
 Hierbij is de focus om het AI te trainen met hartslagdata en bijhorende beelden van gezichten van mensen, waarna deze op enkel de beelden van gezichten moet werken. Het proces heeft als hoofddoel om het uitvoeren van de test en verzamelen van de data normaliseren, zodat de data richting de AI uniform wordt en deze hierdoor beter presteren kan.
 
 ## Wiki-indeling:
+De Wiki bevat een aantal hoofdstukken welke elk relevante links, documentatie of gebruikersaanwijzingen bevatten voor dat deel van het project. 
+
+Momenteel zijn de volgende pagina's beschikbaar:
+* Getting started
+* Mediapipe
