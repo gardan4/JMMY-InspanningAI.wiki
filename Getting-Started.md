@@ -1,10 +1,8 @@
-Voordat dit project gerund kan worden op je eigen machine, zul je een stappen moeten doorlopen. 
-
+Voordat dit project gerund kan worden op je eigen machine, zul je een stappen moeten doorlopen.  
 Deze handelingen zijn op deze pagina vermeld. 
 
 ## Afhankelijkheden installeren
-Start met het openen van een Powershell/Terminal venster in de map waar je de Repository naartoe gecloned hebt. \
-
+Start met het openen van een Powershell/Terminal venster in de map waar je de Repository naartoe gecloned hebt.  
 Run vervolgens deze command:
 `python Inspannings-AI.py`
 
@@ -21,5 +19,10 @@ To add Python to the Windows Path, follow these steps:
    the semicolon character (;)
 ```
 
+> Als het voorkomt dat Windows vraagt om de Python app te installeren, moet je dit laten gebeuren.  
+> Dit is omdat de nieuwe Windows 11 "_Windows Terminal_" app gebruikt wordt, welke de Python 3.10 app nodig heeft. 
+
 ## Het project openen
-Om te starten met het project en de huidige voortgang te zien, open een terminal (PowerShell) venster naar keuze in de map waar je de Repository naartoe gecloned hebt en run deze command: `python main.py`
+Om te starten met het project en de huidige voortgang te zien, open een terminal (PowerShell) venster naar keuze en  
+navigeer naar de map waar je de Repository naartoe gecloned hebt.  
+Run dan deze command: `python main.py`
