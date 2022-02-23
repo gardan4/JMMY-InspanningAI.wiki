@@ -1,1 +1,2 @@
-Hier komt informatie over de mediapipe!
+**Mediapipe Face Mesh**
+De doelstelling
