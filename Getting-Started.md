@@ -1,4 +1,4 @@
-Voordat dit project gerund kan worden op je eigen machine, zul je een stappen moeten doorlopen.  
+Voordat dit project gerund kan worden op je eigen machine, zul je een aantal stappen moeten doorlopen.  
 Deze handelingen zijn op deze pagina vermeld. 
 
 ## Afhankelijkheden installeren
