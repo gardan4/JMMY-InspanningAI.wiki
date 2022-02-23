@@ -17,12 +17,12 @@ De 468 punten op het gezicht worden opgeslagen in x,y,z coördinaten. De x en y 
 
 **2 Basisprincipes**
 
-Metric 3D space:
+1. Metric 3D space:
 
 Er wordt vanuit gegaan dat de camera loodrecht op het gezicht staat geworpen en dat de neus van het gezicht dus naar de camera wijst. Vanuit dit cameraperspectief worden alle 468 punten berekend.
 
   
-Canonisch gezichtsmodel:
+2. Canonisch gezichtsmodel:
 
 Bij elk volgende frame worden de bekende punten op het gezicht gevolgd. Zo hoeven alle punten niet bij elk frame opnieuw berekend te worden. Doordat het systeem weet hoe de 3D punten ten opzicht van elkaar staan, kunnen deze geautomatiseerd uitgelijnd worden voor elk frame met het canonisch gezichtmodel.
 
