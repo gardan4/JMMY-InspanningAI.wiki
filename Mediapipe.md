@@ -9,7 +9,7 @@ Tijdens het casusproject wordt o.a. gebruikt gemaakt van de Face Mesh AI die is 
 ML-pipeline bestaat uit 2 realtime deep neural netwerkmodellen die samenwerken. Ten eerste is er een sensor die gezichtslocaties/coördinaten berekent. En ten tweede is er een 3D-gezichtsoriëntatiemodel die de gezichtsgeometrie voorspelt op basis van regressie.
 Deze werken samen en vormen de AI die gezichtsdetectie mogelijk maken.
 
-# ## # Face geometry module
+# Face geometry module
 
 De 468 punten op het gezicht worden opgeslagen in x,y,z coördinaten. De x en y zijn respectievelijk de breedte en hoogte van het gezicht, genormaliseerd (0.00-1.00). De z representeert de diepte van het punt op het gezicht. Dichter bij de camera wordt de z waarde lager.
 
